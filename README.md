@@ -23,7 +23,7 @@ FinTech · Healthcare · Entertainment Platforms · Enterprise
 SaaS
 
 ### Links
-
+-   Resume: https://nicolas-amabile.github.io/nicolas-amabile/
 -   LinkedIn: https://www.linkedin.com/in/nico-amabile/
 
 ------------------------------------------------------------------------
