@@ -3,20 +3,24 @@
 
 Senior Software Development Engineer in Test (SDET) with 10+ years of
 experience across full‑stack web, mobile, and QA automation leadership.
-Strong hybrid developer‑turned‑SDET profile specializing in scalable
-automated testing ecosystems (unit, integration, API, E2E).
+Hybrid developer‑turned‑SDET focused on building reliable test
+ecosystems and shifting quality left into design, requirements, and
+dependency analysis before defects become expensive.
 
 Discovered a passion for testing around 2017 adopting React Testing
-Library principles --- prioritizing tests that reflect real user
-behavior rather than implementation details to maximize confidence and
-maintainability.
+Library principles --- prioritizing real user behavior and clear
+expectations over implementation details to keep suites resilient and
+meaningful.
 
-Led a full Cypress → Playwright migration reducing CI execution time
-from \~90 min to \~20 min while mentoring a team of SDETs and improving
-reliability.
+Reduced CI execution time \~75% (\~90 min → \~20 min) leading a
+Cypress → Playwright migration, and built AI-assisted triage,
+validation, and workflow tooling (Claude Code, Cursor, MCP) alongside
+multi-layer suites and cross-repo test-data redesigns in high-scale,
+SLO-driven environments.
 
-Industry experience: FinTech, Healthcare, Entertainment platforms,
-Blockchain/Web3, Enterprise SaaS (Construction domain).
+Industry experience: Web & E-Commerce Platforms / Enterprise SaaS,
+FinTech, Healthcare, Entertainment platforms, Blockchain/Web3,
+Enterprise SaaS (Construction domain).
 
 ---
 
@@ -24,22 +28,19 @@ Blockchain/Web3, Enterprise SaaS (Construction domain).
 
 ### Test Automation
 
-Playwright · Cypress · Jest · Testing Library · Detox · Selenium ·
-Appium · API testing · Automation architecture
+Playwright · WebdriverIO · Vitest · Cypress · Jest · Testing Library · Pact · Detox · Selenium · Appium · API testing · Automation architecture
 
 ### Development
 
-JavaScript · TypeScript · Node.js · React · React Native · iOS
-(Swift/Obj‑C) · REST APIs · SQL
+JavaScript · TypeScript · Node.js · React · React Native · iOS (Swift/Obj‑C) · Java/JVM · Shell · REST APIs · SQL
 
-### DevOps / Cloud
+### DevOps, Cloud & AI
 
-GitHub Actions · Jenkins · CircleCI · Docker · AWS · CI optimization
+GitHub Actions · Drone CI · Jenkins · CircleCI · Docker · AWS · Claude Code & Cursor · CI optimization
 
 ### Practices
 
-Shift‑left testing · Hybrid Dev‑QA workflows · Mentoring · Technical
-leadership · Quality strategy
+Shift‑left testing · Hybrid Dev‑QA workflows · Root-cause analysis · Triage & quality gates · Mentoring · Technical leadership · Quality strategy
 
 ---
 
@@ -47,8 +48,15 @@ leadership · Quality strategy
 
 ### SDET / QA Automation Engineer --- [Globant](https://www.globant.com/)
 
-**2023--Present \| Construction / Enterprise SaaS (Confidential
-Client)**
+**2026--Present \| Web & E-Commerce Platform / Enterprise SaaS (Confidential Client)**
+
+- Owned multi-layer test automation (browser UI with WebdriverIO, API/unit with Vitest, and shared test libraries) across three product areas—platform UI/API, a subscription email product, and a partner-facing API—operating under strict SLOs and high-velocity delivery.
+- Turned the triage runbook into AI skills to run fast, evidence-based CI/alert triage, unblock production deploys, and sustain a daily operating loop with custom AI skills, helper scripts, Claude Code, Cursor, and MCP connectors.
+- Drove shift-left quality by analyzing requirements, edge cases, and cross-service dependencies upfront before implementation, authoring layered test strategies and briefs, and evaluating Pact consumer-driven contract testing alongside Vitest and WebdriverIO coverage.
+- Led a cross-repo test-data redesign that removed 6,000+ lines of duplicated or flawed data and utilities, consolidated duplicate specs to reduce suite cost and runtime, and enforced safe test-data hygiene and shared-environment guardrails.
+- Validated developer tickets end to end, investigated scheduled runs to eliminate recurring false alerts, and delivered actionable bug reports with clear reproduction, ruled-out causes, and thorough PR reviews across multiple repositories.
+
+**2023--2026 \| Construction / Enterprise SaaS (Confidential Client)**
 
 - Led Cypress → Playwright migration (100% tests migrated).
 - Reduced CI execution time \~75% (\~90min → \~20min).
@@ -102,6 +110,9 @@ Client)**
 
 **BSc Computer Science --- [Universidad ORT Uruguay](https://www.ort.edu.uy/)**\
 2012--2018
+
+**Technological Baccalaureate in Computing --- [UTU](https://www.utu.edu.uy/)**\
+2009--2011
 
 ## Testing Philosophy
 

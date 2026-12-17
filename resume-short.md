@@ -3,9 +3,8 @@
 
 ### [Globant](https://www.globant.com/) — SDET (2023–Present)
 
-- Led Cypress → Playwright migration reducing CI time ~75%.
-- QA automation architecture and mentoring.
-- AI-assisted QA workflows improving collaboration and efficiency.
+- **Web & E-Commerce Platform / Enterprise SaaS (Confidential Client, 2026–Present):** Owned multi-layer automation (WebdriverIO, Vitest, Pact) across three product areas under strict SLOs; built AI skills (Claude Code, Cursor, MCP) for shift-left strategy, fast triage, and ticket validation; led a cross-repo test-data redesign removing 6,000+ lines and stabilized scheduled runs across executions.
+- **Construction / Enterprise SaaS (Confidential Client, 2023–2026):** Led Cypress → Playwright migration reducing CI time ~75%, mentored 4 SDETs, and introduced AI-assisted QA workflows.
 
 ### [Ranker](https://www.ranker.com/) — Full-Stack Developer (2022–2023)
 
